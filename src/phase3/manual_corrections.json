@@ -137,5 +137,22 @@
    "https://www.urac.org/directory/accreditation-details/?certification=SPP010067",
    "https://www.brownhealth.org/news/lifespan-brown-university-health"
   ]
+ },
+ {
+  "system_id": "HSI00001428",
+  "_why": "Reviewer did not link the subsidiary's legal name to the system: Harness Health Specialty Pharmacy (Harness Health Central Pharmacy Services, LLC, Mason OH) holds URAC Specialty Pharmacy SPP010197 and Mail Service MSP010033, full accreditation 2024-04-01 to 2027-04-01 (URAC roster 2026-09-23); harnessrx.com states URAC and ACHC specialty accreditation. Correction first made 2026-10-02 on the Surface; reapplied 2026-12-10.",
+  "accreditations": [
+   "URAC SPP010197 Specialty Pharmacy",
+   "URAC MSP010033 Mail Service Pharmacy"
+  ],
+  "evidence_urls": [
+   "https://www.urac.org/directory/accreditation-details/?certification=SPP010197",
+   "https://www.urac.org/directory/accreditation-details/?certification=MSP010033",
+   "https://harnessrx.com/"
+  ],
+  "pharmacy_names": "Harness Health Specialty Pharmacy | Harness Health Pharmacy | Community Mercy Home Care Services Pharmacy",
+  "tier": "Owned, accredited",
+  "tier_source": "URAC SPP010197 Specialty Pharmacy + MSP010033 Mail Service held by Harness Health Central Pharmacy Services, LLC (manual correction)",
+  "confidence": "High"
  }
 ]
